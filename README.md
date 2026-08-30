@@ -1,18 +1,54 @@
+<!-- Header Banner -->
+<p align="center">
+  <img src="https://i.imgur.com/8MupZHY.png" width="100%" alt="Banner"/>
+</p>
 
-# 𝐻𝒾 𝒾'𝓂 𝓂𝑜𝒽𝒶𝓂𝓂𝒶𝒹𝑀𝑒𝒽𝒹𝒾
+<h1 align="center">Hi, I'm mohammadMehdi 👋</h1>
+<h3 align="center">Front-end Developer | Computer Science Student</h3>
 
-I am 21 years old and a student of computer science. I am a front-end web developer and I am currently learning React.
+---
 
+## 🚀 About Me
 
-## My Skills
+- 🎓 22 years old, studying **Computer Science**
+- 💻 Front-end developer focused on **React**
+- 🌱 Currently learning modern JavaScript & component-based UI design
+- 🎨 Love building clean, modern, responsive UIs
 
- - ![javascript](https://img.shields.io/badge/%F0%9D%93%99%F0%9D%93%AA%F0%9D%93%BF%F0%9D%93%AA%20%F0%9D%93%A2%F0%9D%93%AC%F0%9D%93%BB%F0%9D%93%B2%F0%9D%93%B9%F0%9D%93%BD-black?logo=javascript) 
+---
 
-- ![html](https://img.shields.io/badge/𝓗𝓽𝓶𝓵-black?logo=Html5)
+## 🛠 Tech Stack
 
-- ![css](https://img.shields.io/badge/%F0%9D%93%92%F0%9D%93%BC%F0%9D%93%BC-black?logo=Css)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" />
+</p>
 
-- ![tailwindcss](https://img.shields.io/badge/%F0%9D%93%BD%F0%9D%93%AA%F0%9D%93%B2%F0%9D%93%B5%F0%9D%94%80%F0%9D%93%B2%F0%9D%93%B7%F0%9D%93%AD-black?logo=tailwindcss)
+---
 
-- ![bootstrap](https://img.shields.io/badge/%F0%9D%93%91%F0%9D%93%B8%F0%9D%93%B8%F0%9D%93%BD%F0%9D%93%A2%F0%9D%93%BD%F0%9D%93%BB%F0%9D%93%AA%F0%9D%93%B9-black?logo=bootstrap)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mohammadmehdi18080&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadmehdi18080&layout=compact&theme=tokyonight" height="160" />
+</p>
+
+---
+
+## 🔥 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadmehdi18080&theme=tokyo-night" />
+</p>
+
+---
+
+## 📫 Contact
+
+- GitHub: **mohammadmehdi18080**
+- Open to collaborations & learning new technologies!
 
