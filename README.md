@@ -1,96 +1,117 @@
-<!-- Header Banner -->
+<!-- ======================= HEADER ======================= -->
 
 <p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=mohammadMehdi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=220&section=header&text=mohammadMehdi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38"
     width="100%"
-    alt="Header Banner"
+    alt="mohammadMehdi"
   />
 </p>
 
-<h1 align="center">Hi, I'm mohammadMehdi 👋</h1>
+<h1 align="center">Hi, I'm MohammadMehdi 👋</h1>
 
-<h3 align="center">
-  Front-end Developer | Computer Science Student
-</h3>
+<p align="center">
+  <strong>Front-end Developer</strong> •
+  <strong>Computer Science Student</strong>
+</p>
+
+<p align="center">
+  I build clean, modern and responsive web interfaces with React.
+</p>
+
+<p align="center">
+  <a href="https://github.com/mohammadmehdi18080">
+    <img
+      src="https://img.shields.io/badge/GitHub-mohammadmehdi18080-181717?style=for-the-badge&logo=github"
+      alt="GitHub"
+    />
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 22 years old, studying **Computer Science**
-* 💻 Front-end developer focused on **React**
-* 🌱 Currently learning modern JavaScript & component-based UI design
-* 🎨 Love building clean, modern, responsive UIs
+- 🎓 Computer Science student
+- 💻 Front-end developer focused on React
+- 🌱 Currently improving my JavaScript fundamentals
+- ⚛️ Learning React and component-based UI development
+- 🎨 Interested in clean, modern and responsive interfaces
+- 🧩 I enjoy turning ideas into functional web applications
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" alt="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="45" alt="Bootstrap"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" alt="React"/>
-</p>
+### Languages & Markup
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=mohammadmehdi18080&show_icons=true&theme=tokyonight&hide_border=true"
-    height="170"
-    alt="GitHub Stats"
+<p>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+    width="48"
+    alt="JavaScript"
   />
-
-<img 
- src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadmehdi18080&layout=compact&theme=tokyonight&hide_border=true"
- height="170"
- alt="Top Languages"
-/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=mohammadmehdi18080&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+    width="48"
+    alt="HTML5"
+  />
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+    width="48"
+    alt="CSS3"
   />
 </p>
 
----
+### Frameworks & Libraries
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadmehdi18080&theme=tokyo-night&hide_border=true"
-    width="95%"
-    alt="Contribution Graph"
+<p>
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+    width="48"
+    alt="React"
+  />
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+    width="48"
+    alt="Tailwind CSS"
+  />
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+    width="48"
+    alt="Bootstrap"
   />
 </p>
 
 ---
 
-## 📫 Contact
+## ⚛️ React
 
-* GitHub: **mohammadmehdi18080**
-* Open to collaborations & learning new technologies!
+Currently working with:
+
+- `useState`
+- `useEffect`
+- `useRef`
+- `useContext`
+- `useReducer`
+- `useCallback`
+- `forwardRef`
+- `useImperativeHandle`
+- Props & Component Composition
+- Portals
+- State Management
 
 ---
 
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer"
-    width="100%"
-    alt="Footer"
-  />
-</p>
+## 📚 Currently Learning
+
+```text
+JavaScript
+   ↓
+React
+   ↓
+Component Architecture
+   ↓
+State Management
+   ↓
+Real-world Projects
