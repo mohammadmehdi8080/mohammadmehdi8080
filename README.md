@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://i.imgur.com/8MupZHY.png" width="100%" alt="Banner"/>
+  <img src="https://raw.githubusercontent.com/mohammadmehdi18080/mohammadmehdi18080/main/assets/header.png" width="85%" alt="Banner"/>
 </p>
 
 <h1 align="center">Hi, I'm mohammadMehdi 👋</h1>
@@ -20,29 +20,29 @@
 ## 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats (No Error Version)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohammadmehdi18080&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadmehdi18080&layout=compact&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammadmehdi18080&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohammadmehdi18080&theme=tokyonight" height="160" />
 </p>
 
 ---
 
-## 🔥 Contribution Graph
+## 🔥 Contribution Graph (Stable Version)
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadmehdi18080&theme=tokyo-night" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mohammadmehdi18080&theme=tokyonight" />
 </p>
 
 ---
@@ -51,4 +51,3 @@
 
 - GitHub: **mohammadmehdi18080**
 - Open to collaborations & learning new technologies!
-
